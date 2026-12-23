@@ -116,6 +116,9 @@ Annual Computer Security Applications Conference (ACSAC 2021)<br>[[<i class="fa-
 
 ## Patents
 
+- **METHOD AND APPARATUS FOR FUNCTION SIMILARITY IDENTIFICATION USING SOURCE CODE-BINARY CROSS-MATCHING**<br> 
+Seunghoon Woo, Heedong Yang<br>Domestic, Application, 10-2026-0205002, Oct. 22. 2026.
+
 - **METHOD AND APPARATUS FOR DETECTING PROPAGATION OF SECURITY VULNERABILITIES OF OPEN SOURCE SOFTWARE INHERENT IN COMPONENTS OF TARGET SOFTWARE**<br> 
 Heejo Lee, Seunghoon Woo<br>International (US), Registration, US 12,694,126 B2, Jul. 28. 2026. [[<i class="fa-solid fa-file"></i> material]](/assets/patents/US_V1SCAN26.pdf)
 
